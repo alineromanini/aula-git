@@ -1,1 +1,2 @@
-Java é uma ling de programação.
+Java é uma linguagem de programação.
+Java é uma linguagem orientada a objetos.
